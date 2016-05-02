@@ -4,4 +4,4 @@ Welcome to the dojo_rules wiki! In this wiki we'll provide you with information 
 
 All members should read the rules
 
-prject forked from: https://github.com/deadlyvipers
+project forked from: https://github.com/deadlyvipers
